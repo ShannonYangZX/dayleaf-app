@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>一叶 · Dayleaf</title><meta name="theme-color" content="#f6f8fc">
+<meta name="description" content="一键计时，按周分配时间，查看每天的学习和工作记录。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="一叶">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://api.github.com 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./leaf192.png">
+<link rel="apple-touch-icon" href="./leaf192.png">
+<link rel="stylesheet" href="./leaf.css">
+</head>
+<body>
+<header><div class="bar wrap"><button class="brand" data-do="page" data-id="today" aria-label="一叶 首页"><svg width="32" height="32" viewBox="0 0 40 40" fill="none"><path fill="#265fcc" d="M4 34C1 14 13 5 35 4C37 19 31 35 9 35L26 13Q14 24 4 34Z"/><path fill="#7aa9fa" d="M2 17C-1 11 3 5 9 2C12 8 9 14 2 17Z"/></svg><span>一叶</span><small>Dayleaf</small></button>
+<nav id="nav"></nav><div class="links"><button id="running" class="mini" data-do="active" hidden></button><button id="settings" data-do="settings" class="icon" aria-label="设置与备份" title="设置与备份"></button><button type="button" data-do="cloud" id="cloudStatus" class="cloudBtn" aria-label="多端同步">同步</button></div></div></header>
+<main class="wrap" id="main"></main>
+<dialog id="modal" aria-labelledby="mtitle"></dialog>
+<div id="snack" role="status" aria-live="polite"></div>
+<input id="pick" type="file" accept=".json,application/json" hidden>
+<noscript>请开启 JavaScript 使用一叶。</noscript><script src="./leaf.js"></script></body></html>
